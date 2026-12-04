@@ -1,0 +1,46 @@
+{
+  "name": "bitstamp-crypto-markets-mcp",
+  "version": "1.0.1",
+  "description": "Live Bitstamp regulated crypto exchange tickers, OHLC candlesticks, orderbook depth, trading pairs, and recent trades over MCP.",
+  "type": "module",
+  "license": "MIT",
+  "author": "theluckystrike",
+  "mcpName": "io.github.theluckystrike/bitstamp-crypto-markets-mcp",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/theluckystrike/bitstamp-crypto-markets-mcp"
+  },
+  "homepage": "https://www.mcpstamp.com/free-servers/bitstamp-crypto-markets-mcp/",
+  "bin": {
+    "bitstamp-crypto-markets-mcp": "src/stdio.js"
+  },
+  "main": "src/stdio.js",
+  "files": [
+    "src",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "test": "node --test",
+    "start": "node src/stdio.js",
+    "deploy": "wrangler deploy --config wrangler.toml"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.25.0",
+    "zod": "^3.25.0"
+  },
+  "keywords": [
+    "mcp",
+    "mcp-server",
+    "model-context-protocol",
+    "bitstamp",
+    "crypto-markets",
+    "orderbook",
+    "ohlc",
+    "market-data",
+    "cloudflare-workers"
+  ]
+}
